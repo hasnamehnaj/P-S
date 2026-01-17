@@ -1,0 +1,138 @@
+.work-sans-font{
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400px;
+  color: #727272;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+
+.display-flex{
+   display: flex;
+ 
+}
+header{
+     background-color:rgb(255, 144, 14,0.1);
+     max-width: 100%;
+     padding: 3rem 8.5rem;
+}
+header nav h3{
+    font-weight: 700;
+    font-size: 2rem;
+}
+.navbar{
+    justify-content: space-between;
+    align-items: center;
+   
+     
+}
+.list{
+    gap: 30px;
+    
+}
+header nav ul li a{
+    color:#424242;
+    text-decoration: none;
+}
+header nav ul li{
+    list-style: none;
+}
+
+.navbar,.banner{
+    width: 100%;
+    margin: 0 auto;
+
+}
+.banner-info{
+   text-align: center;
+}
+
+
+.banner-img{ 
+    width: 100%;
+}
+.banner-info h3{
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    
+}
+
+button{
+    padding: 1rem 1rem;
+    background-color:#FF900E;
+    border-radius: 8px;
+    border-style: none;
+    margin: 3rem 0;
+    color: #FFFFFF;
+    font-size:1rem;
+}
+.banner p{
+    color: #727272;
+}
+
+
+ .main-container{
+    align-items: center;
+    justify-content: center;
+    margin-top: 5rem;
+ }
+ .container{
+    max-width: 100%;
+    padding: 3rem 6rem 0 8.5rem;
+ }
+
+ .container-img{
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: repeat(2,1fr);
+ }
+.container-info{
+    margin-left:4rem;
+    margin-top: 20px;
+}
+.container-info h1{
+    font-size: 2rem; 
+    color:#131313;
+}
+.container-info p{
+    color: #727272;
+    margin:1.24rem 0 -0.5rem 0;
+    line-height: 1.25rem;
+    font-size: 0.6rem;
+    max-width: 100%;
+}
+#Quick{
+    color: #727272;
+}
+span{
+    color: #FF900E;
+}
+
+@media screen and (max-width:576px){
+.navbar,.list{
+      flex-direction: column;
+       max-width: 100%;
+    }
+    header{
+       max-width: 100%;
+    }
+   
+    .list{
+     gap: 20px;
+}
+ .container-img,.main-container{
+    display: block;
+}
+ .container-info{
+    text-align: center;
+    margin:0;
+     max-width: 100%;
+ }
+
+
+ }
